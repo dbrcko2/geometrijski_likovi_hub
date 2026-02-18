@@ -11,6 +11,8 @@ public class GeometrijskiLikDriver {
         ucilica.dodaj(p1);
         ucilica.dodaj(t1);
 
+        ucilica.dodaj();
+
         System.out.println("=== Prije sortiranja ===");
         ucilica.ispisiSve();
 
